@@ -1,0 +1,23 @@
+{
+  "name": "cheevo-widget",
+  "version": "1.0.0",
+  "description": "RetroAchievements Discord widget service",
+  "author": "neovenise",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "setup": "bun run src/setup.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@retroachievements/api": "^2.10.0",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/node-cron": "^3.0.11",
+    "bun-types": "^1.1.17",
+    "typescript": "^5.5.3"
+  }
+}

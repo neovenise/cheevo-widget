@@ -1,0 +1,72 @@
+{
+  "surfaces": {
+    "widget_top": {
+      "layout": "widget_top_hero",
+      "components": {
+        "title": { "fields": { "text": { "value_type": "data", "presentation_type": "text", "value": "ra_username" } } },
+        "subtitle_1": { "fields": { "text": { "value_type": "data", "presentation_type": "text", "value": "ra_rank" } } },
+        "hero_image": { "fields": { "image": { "value_type": "data", "presentation_type": "image", "value": "ra_avatar" } } }
+      }
+    },
+    "widget_bottom": {
+      "layout": "widget_bottom_stats",
+      "components": {
+        "stat_1": {
+          "fields": {
+            "value": { "value_type": "data", "presentation_type": "number", "value": "ra_points" },
+            "label": { "value_type": "custom_string", "presentation_type": "text", "value": "Points" }
+          }
+        },
+        "stat_2": {
+          "fields": {
+            "value": { "value_type": "data", "presentation_type": "number", "value": "ra_games_beaten" },
+            "label": { "value_type": "custom_string", "presentation_type": "text", "value": "Games Beaten" }
+          }
+        },
+        "stat_3": {
+          "fields": {
+            "value": { "value_type": "data", "presentation_type": "text", "value": "ra_last_game" },
+            "icon": { "value_type": "data", "presentation_type": "image", "value": "ra_last_game_icon" },
+            "label": { "value_type": "custom_string", "presentation_type": "text", "value": "Most Recently Played" }
+          }
+        },
+        "stat_4": {
+          "fields": {
+            "value": { "value_type": "data", "presentation_type": "number", "value": "ra_achievements_unlocked" },
+            "label": { "value_type": "custom_string", "presentation_type": "text", "value": "Achievements Unlocked" }
+          }
+        },
+        "stat_5": {
+          "fields": {
+            "value": { "value_type": "data", "presentation_type": "number", "value": "ra_games_mastered" },
+            "label": { "value_type": "custom_string", "presentation_type": "text", "value": "Games Mastered" }
+          }
+        },
+        "stat_6": {
+          "fields": {
+            "value": { "value_type": "data", "presentation_type": "text", "value": "ra_last_achievement" },
+            "icon": { "value_type": "data", "presentation_type": "image", "value": "ra_last_achievement_icon" },
+            "label": { "value_type": "custom_string", "presentation_type": "text", "value": "Last Achievement Unlocked" }
+          }
+        }
+      }
+    },
+    "activity_accessory": {
+      "layout": "activity_accessory_stat",
+      "components": {
+        "stat": {
+          "fields": {
+            "text": { "value_type": "data", "presentation_type": "number", "value": "ra_points" },
+            "label": { "value_type": "custom_string", "presentation_type": "text", "value": "Points" }
+          }
+        }
+      }
+    },
+    "add_widget_preview": {
+      "layout": "add_widget_preview_hero",
+      "components": {
+        "hero_image": { "fields": { "image": { "value_type": "data", "presentation_type": "image", "value": "ra_avatar" } } }
+      }
+    }
+  }
+}
